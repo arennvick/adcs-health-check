@@ -35,15 +35,8 @@ Whether you are a **PKI administrator**, **security engineer**, or **IT auditor*
 
 ## 🎬 Demo
 
-<div align="center">
+<img width="1891" height="909" alt="ad-cs-health-check-dashboard-summary" src="https://github.com/user-attachments/assets/726203ae-0b27-4671-9d65-f80c19e544d1" />
 
-> 📸 **[Insert Hero GIF Here]**
-> **File name:** `demo-hero.gif`
-> **Description:** Animated GIF showing the script running in PowerShell (fast-forward through the 12 progress lines), then the HTML report auto-opening in the browser, followed by the user clicking through filters and expanding sections. Keep to 8-12 seconds. Loop.
-
-</div>
-
----
 
 ## ✨ Why This Tool Exists
 
@@ -120,91 +113,7 @@ Every enterprise depends on **Active Directory Certificate Services**. Yet most 
 
 ---
 
-## 📸 Screenshots
 
-### 📊 Interactive Dashboard
-
-<div align="center">
-
-> 📸 **[Insert Image 1 Here]**
-> **File name:** `screenshot-dashboard.png`
-> **Description:** Full-width screenshot of the top of the HTML report showing the navy header with "ADCS Health Check Report", all five summary cards (Overall Health, Healthy, Warnings, Critical, Informational), and the filter bar below. Use a report showing a mix of statuses to make it visually interesting.
-
-*The dashboard gives you an instant view of your CA\'s overall health at a glance.*
-
-</div>
-
----
-
-### 🔍 Detailed Findings Table
-
-<div align="center">
-
-> 📸 **[Insert Image 2 Here]**
-> **File name:** `screenshot-findings-table.png`
-> **Description:** Screenshot of the main findings table with visible rows showing different categories (CA Certificate, CRL Health, Security, etc.) and multiple status badges (red Critical, yellow Warning, green Healthy, blue Info). Include the column headers.
-
-*Every finding includes category, check name, color-coded status, diagnostic details, and a clear recommendation.*
-
-</div>
-
----
-
-### 🎚️ Live Filtering & Search
-
-<div align="center">
-
-> 📸 **[Insert Image 3 Here]**
-> **File name:** `screenshot-filter-critical.png`
-> **Description:** Screenshot showing the filter bar with the "Critical" button in active (red-highlighted) state, and the findings table below showing only critical rows. Should visually demonstrate the filtering interaction.
-
-*One-click filters let you quickly focus on what matters. Combine with the search box for precise views.*
-
-</div>
-
----
-
-### 📋 Published Templates Section
-
-<div align="center">
-
-> 📸 **[Insert Image 4 Here]**
-> **File name:** `screenshot-templates.png`
-> **Description:** Screenshot of the "Published Certificate Templates" collapsible section expanded, showing a list of typical templates (Web Server, User, Machine, Domain Controller Authentication, etc.). Use generic template names — no organization-specific prefixes.
-
-*A dedicated section lists every certificate template published on your CA — perfect for template audits.*
-
-</div>
-
----
-
-### 📱 Mobile View
-
-<div align="center">
-
-> 📸 **[Insert Image 5 Here]**
-> **File name:** `screenshot-mobile.png`
-> **Description:** Screenshot of the HTML report viewed on a mobile phone. Summary cards stacked vertically, filter bar in column layout, findings table horizontally scrollable. Shows the responsive design in action.
-
-*Fully responsive — review your CA health from any device, anywhere.*
-
-</div>
-
----
-
-### 💻 PowerShell Execution
-
-<div align="center">
-
-> 📸 **[Insert Image 6 Here]**
-> **File name:** `screenshot-powershell.png`
-> **Description:** Screenshot of the PowerShell console showing the script running. Displays the banner ("AD CS Health Check v1.2 - by core365.cloud"), target server line, output path line, all 12 "[X/12] Checking..." progress lines, and the final success box.
-
-*Clean, colorful console output shows every phase as it runs.*
-
-</div>
-
----
 
 ## ⚡ Quick Start
 
@@ -627,64 +536,6 @@ If this tool has helped you:
 
 ---
 
-## 📸 Screenshot Reference Summary
-
-For your convenience, here is a summary of all screenshots to add to the repository under `/screenshots/`:
-
-| # | File Name | Purpose | Where in README |
-|---|-----------|---------|-----------------|
-| 1 | `demo-hero.gif` | Animated demo | Top of README (Demo section) |
-| 2 | `screenshot-dashboard.png` | Full dashboard view | Screenshots > Interactive Dashboard |
-| 3 | `screenshot-findings-table.png` | Findings table with badges | Screenshots > Detailed Findings Table |
-| 4 | `screenshot-filter-critical.png` | Active filter state | Screenshots > Live Filtering |
-| 5 | `screenshot-templates.png` | Templates section | Screenshots > Published Templates |
-| 6 | `screenshot-mobile.png` | Mobile responsive view | Screenshots > Mobile View |
-| 7 | `screenshot-powershell.png` | PowerShell console output | Screenshots > PowerShell Execution |
-
-**Recommended image dimensions:**
-- Screenshots: **1200×800px** (retina-friendly)
-- Mobile screenshot: **375×812px** or **414×896px**
-- Hero GIF: **1200×675px**, under 5MB, 8-12 seconds
-
----
-
-## 🎨 Featured Repository Image (Social Preview)
-
-For the **GitHub social preview** (the image shown when your repo is shared on Twitter, LinkedIn, etc.):
-
-**File name:** `social-preview.png`
-**Dimensions:** 1280×640px
-**Contents suggestions:**
-- Left side: Bold text "ADCS Health Insight" + tagline "Automated PKI Health Reports"
-- Right side: Screenshot of the report dashboard
-- Bottom: "by core365.cloud" branding
-- Color scheme: Navy background with accent colors
-
-**How to set it:** Go to your GitHub repo → **Settings** → **Social preview** → Upload image.
-
----
-
-## 📌 Additional GitHub Repo Configuration
-
-### About Section (top-right of your repo)
-
-**Description:**
-```
-🛡️ Free PowerShell health check for Active Directory Certificate Services. 40+ checks. Beautiful HTML reports. Zero dependencies. Built by core365.cloud.
-```
-
-**Website:** `https://core365.cloud`
-
-**Topics (tags):**
-```
-powershell, active-directory, adcs, pki, certificate-authority, health-check,
-windows-server, security, audit, crl, esc6, html-report, monitoring,
-automation, sysadmin
-```
-
----
-
-<div align="center">
 
 **Happy monitoring! 🎯**
 
